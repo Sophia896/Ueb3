@@ -5,15 +5,9 @@ public class H2_Main {
 	public static void main(String[] args) {
 		boolean x= true, y= false, a = true, b= false, c= true;
 		int input = 10;
-		 if ( input == 10 || input == 11) {
-			 x = true;
-		 } else {
-			 x = false;
-		 } if ( input == 11 || input == 1) {
-			 y = true ;
-		 } else {
-			 y = false; 
-		 }
+		 x = ( input == 10 || input == 11);
+		 y =( input == 11 || input == 1);
+		 
 		 boolean E1= x;
 		 boolean E2 = y;
 		 boolean E3 = (x != y);
