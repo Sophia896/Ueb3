@@ -31,6 +31,6 @@ public class H2_Main {
 		c = true;
 	}
 	 
-	 System.out.println(", x= "+ x + ", y= " + y+  ", a= "  +a+  ", b= " + b+ ", c= " + c);
+	 System.out.println(" x= "+ x + ", y= " + y+  ", a= "  +a+  ", b= " + b+ ", c= " + c);
 	}
 }
